@@ -6,7 +6,7 @@ Dinghy sailing with the tiller in one hand and the rope in the other. Learn to s
 
 **Play:** open https://sebharmsworth.github.io/mind-the-boom-vr/ in your headset's browser and press Play in VR. It also plays on a phone, tablet or computer.
 
-- This is trial 0.1.
+- This is trial 0.1.1.
 - Six short lessons: go and stop, steering, tacking, sailing upwind, gybing, and getting her back up after a capsize. Then a timed triangle, a race, and free sailing in four winds.
 - Squeeze the grip of your back hand to hold the tiller, and your front hand to hold the rope. Pull to bring the sail in, let go to stop.
 - Lean out to keep her flat, and duck when the boom comes over.
